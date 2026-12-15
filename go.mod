@@ -1,8 +1,8 @@
 module github.com/moshevayner/k8s-controller-go-podinfo
 
-go 1.26.7
+go 1.27.4
 
-toolchain go1.26.8
+toolchain go1.27.0
 
 require (
 	github.com/onsi/ginkgo/v2 v2.36.0
